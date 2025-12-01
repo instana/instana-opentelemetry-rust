@@ -67,7 +67,7 @@ git_config_setup() {
   local mail=$2
   local default_branch=$3
 
-  # setting git config
+  # Setting git config
   echo "setting up git config"
   git config user.name "$username"
   git config user.email "$mail"
